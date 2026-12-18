@@ -29472,7 +29472,13 @@
       "POPUP.LEAVE_LOBBY_TO_MARKETPLACE_DESC": "Ця дія перенесе вас до Магазину, <b>і ви залишите поточне лобі.</b>\r\nПродовжити?",
       "POPUP.LEAVE_LOBBY_TO_MARKETPLACE_TITLE": "Перейти до Магазину?",
       "SYSTEM.POPUP_GROUP_JOIN_ERROR_DESC": "При спробі приєднатися до групи виникла помилка.<br/>Якщо проблема не зникне, відскануйте QR-код або перейдіть за адресою <https://flightsimulator.zendesk.com/hc/en-us> для звернення до служби підтримки.<br/><br/>Код помилки: {ERROR_CODE}",
-      "SYSTEM.POPUP_GROUP_JOIN_ERROR_TITLE": "Проблема із групою"
+      "SYSTEM.POPUP_GROUP_JOIN_ERROR_TITLE": "Проблема із групою",
+      "MARKETPLACE.BUY_ON_MARKETPLACE": "Купити у магазині",
+      "MARKETPLACE.ITEM.EXPIRE": "Цей контент можна придбати до {DATE}. Після цієї дати він більше не буде доступний у магазині.",
+      "MARKETPLACE.ITEM.TRIAL_EXPIRE": "До {Date} контент доступний для безкоштовного ознайомлення, після цієї дати він стане платним.",
+      "MARKETPLACE.LEAVING_SOON": "Скоро стане недоступним",
+      "MARKETPLACE.UNTIL_DATE": "до {DATE}",
+      "MENU.DNE_TITLE": "Дюна"
     }
   }
 }
